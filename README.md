@@ -1,49 +1,46 @@
-<h1 align="center">hey there <span>🐈‍⬛</span></h1>
-<p align="center"><b>i'm <span style="color:#CBA6F7">satya</span> — i build full-stack things, mostly around web, blockchain.</b></p>
+# Satya | satyaorz
 
-<!--
-  Terminal-like profile section with updated info box: no visitor, role changed, x added, stack/tools removed.
--->
+**Smart-Contract Developer and Security Researcher**
 
-```h
-++++++++++++**++++++*****           ┌──────────────────────────────────────────────┐
-+++++++++*%@@@@%*++++++**           │ name     : Satya                            │
-==++++++*%####%@@#+++++++           │ age      : 19                               │
-========+++****#%#+++++++           │ role     : Software Developer               │
-========+++*+##*#++++++++           │ focus    : Web & Blockchain                 │
-========++***#**#+===++++           │ OS       : Linux (GNOME + Fedora)           │
-++++=----=++***+-====++++           │ x        : satyaorz                         │
-===---::--+*##*=:::--::=+           │ username : butterpaneermasala               │
-==------+*+++++#*----::=+           └──────────────────────────────────────────────┘
-++=-=*%%###***#%@@#*=--++
-++*#%@%%%@%#+*%%%%%%%%#**
-+*%@%%%%%%%%%@@%@@%@@%%%*
-*#%@@%@%%@%%@@%%@%%%%%%%#
-```
+## 📂 Portfolio & Findings
 
-<!-- Badges -->
-<p align="center">
-  <img src="https://img.shields.io/badge/Code-Full%20Stack-7aa2f7?style=flat&logo=typescript&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Focus-Web%20%26%20Blockchain-f9e2af?style=flat&logo=ethereum&logoColor=black"/>
-  <img src="https://img.shields.io/badge/OS-Linux-89dceb?style=flat&logo=linux&logoColor=black"/>
-</p>
+### <img src="https://pbs.twimg.com/profile_images/1806266423548735488/zWudaEmt.jpg" alt="CodeHawks Logo" width="27" height="27"> CodeHawks
 
----
+| Contest | High Risk | Medium Risk | Low Risk | Security Report | Ranking |
+|---------|-----------|-------------|----------|-----------------|---------|
+| - | - | - | - | - |
 
-<div align="center">
-  <b>github activity</b><br>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=butterpaneermasala&days=30&bg_color=1e1e2e&color=CBA6F7&line=CBA6F7&point=45475A&area=true&hide_border=true"/>
-</div>
+<!-- ### <img src="https://code4rena.com/images/c4-logo-icon.svg" alt="Code4rena Logo" width="27" height="27"> Code4rena
 
-<table align="center">
-  <tr>
-    <td align="center">
-      <b>top languages</b><br>
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=butterpaneermasala&layout=compact&theme=radical&hide_border=true"/>
-    </td>
-    <td align="center">
-      <b>visitor count</b><br>
-      <img src="https://count.getloli.com/get/@butterpaneermasala?theme=booru-vp" alt="visitor badge"/>
-    </td>
-  </tr>
-</table>
+| Contest | High Risk | Medium Risk | Low Risk | Security Report | Ranking | Team Name |
+|---------|-----------|-------------|----------|-----------------|---------|-----------|
+| - | - | - | - | - |
+
+### <img src="https://www.google.com/s2/favicons?sz=64&domain_url=https://audits.sherlock.xyz/" alt="Sherlock Logo" width="27" height="27"> Sherlock
+
+| Contest | High Risk | Medium Risk | Security Report | Ranking | Team Name |
+|---------|-----------|-------------|-----------------|---------|-----------|
+| - | - | - | - | - |
+
+### <img src="https://immunefi.com/apple-touch-icon.png" alt="Immunefi Logo" width="27" height="27"> Immunefi
+
+| Contest | High Risk | Medium Risk | Low Risk | Insights | Security Report | Ranking | Team Name |
+|---------|-----------|-------------|----------|----------|-----------------|---------|-----------|
+| - | - | - | - | - |
+
+### <img src="https://www.google.com/s2/favicons?sz=64&domain_url=https://cantina.xyz/" alt="Cantina Logo" width="27" height="27"> Cantina
+
+| Contest | High Risk | Medium Risk | Low Risk | Link |
+|---------|-----------|-------------|----------|------|
+| - | - | - | - | - | -->
+
+<!-- 
+## 🏆 Audit Contest Profiles
+
+You can find my public audit work and rankings on:
+
+- **Code4rena**: []()
+- **Sherlock**: []()
+- **Immunefi**: []()
+- **CodeHawks**: []()
+- **Cantina**: []() -->
