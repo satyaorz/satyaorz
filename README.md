@@ -2,6 +2,8 @@
 
 **Smart-Contract Developer and Security Researcher**
 
+[HackenProof](https://hackenproof.com/hacker/satyaorz)
+<!--
 ## 📂 Portfolio & Findings
 
 ### <img src="https://pbs.twimg.com/profile_images/1806266423548735488/zWudaEmt.jpg" alt="CodeHawks Logo" width="27" height="27"> CodeHawks
@@ -10,7 +12,7 @@
 |---------|-----------|-------------|----------|-----------------|---------|
 | - | - | - | - | - |
 
-<!-- ### <img src="https://code4rena.com/images/c4-logo-icon.svg" alt="Code4rena Logo" width="27" height="27"> Code4rena
+ ### <img src="https://code4rena.com/images/c4-logo-icon.svg" alt="Code4rena Logo" width="27" height="27"> Code4rena
 
 | Contest | High Risk | Medium Risk | Low Risk | Security Report | Ranking | Team Name |
 |---------|-----------|-------------|----------|-----------------|---------|-----------|
