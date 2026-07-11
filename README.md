@@ -2,8 +2,8 @@
 
 **Smart-Contract Developer and Security Researcher**
 
-[HackenProof](https://hackenproof.com/hacker/satyaorz)
-[Sherlock](https://audits.sherlock.xyz/watson/satyaorz)
+[HackenProof](https://hackenproof.com/hacker/satyaorz) |
+[Sherlock](https://audits.sherlock.xyz/watson/satyaorz) |
 [Cantina](https://cantina.xyz/u/satyaorz)
 <!--
 ## 📂 Portfolio & Findings
