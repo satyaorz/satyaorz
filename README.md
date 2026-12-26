@@ -6,9 +6,9 @@ Backend systems (Go) · Security research
 
 ## Projects
 
-- **[StrataDB](https://github.com/satyaorz/stratadb)** — Replicated KV store in Go (gRPC, Raft, LSM/WAL).
-- **[DWDEIE](https://github.com/satyaorz/dwdeie)** — Async webhook delivery engine in Go (Postgres `SKIP LOCKED`, Redis, HMAC, SSRF-safe).
-- **[MedVault](https://github.com/satyaorz/medvault)** — Personal health record pipeline (Go, Postgres, Redis, FastAPI, Next.js).
+- **[StrataDB](https://github.com/satyaorz/stratadb)** 🐛 Replicated KV store in Go (gRPC, Raft, LSM/WAL).
+- **[DWDEIE](https://github.com/satyaorz/dwdeie)** 🐛 Async webhook delivery engine in Go (Postgres `SKIP LOCKED`, Redis, HMAC, SSRF-safe).
+- **[MedVault](https://github.com/satyaorz/medvault)** 🐛 Personal health record pipeline (Go, Postgres, Redis, FastAPI, Next.js).
 
 ## Security
 
