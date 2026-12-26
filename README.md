@@ -1,50 +1,20 @@
-# Satya | satyaorz
+# Satya (`satyaorz`)
 
-**Smart-Contract Developer and Security Researcher**
+Backend systems (Go) · Security research
 
-[HackenProof](https://hackenproof.com/hackers/satyaorz) |
-[Sherlock](https://audits.sherlock.xyz/watson/satyaorz) |
-[Cantina](https://cantina.xyz/u/satyaorz)
-<!--
-## 📂 Portfolio & Findings
+[Portfolio](https://satyaorz.github.io) · [LinkedIn](https://www.linkedin.com/in/satyaorz) · [X](https://x.com/satyaorz) · [HackenProof](https://hackenproof.com/hackers/satyaorz) · [Cantina](https://cantina.xyz/u/satyaorz) · [Immunefi](https://immunefi.com/profile/satyaorz) · [Sherlock](https://audits.sherlock.xyz/watson/satyaorz)
 
-### <img src="https://pbs.twimg.com/profile_images/1806266423548735488/zWudaEmt.jpg" alt="CodeHawks Logo" width="27" height="27"> CodeHawks
+## Projects
 
-| Contest | High Risk | Medium Risk | Low Risk | Security Report | Ranking |
-|---------|-----------|-------------|----------|-----------------|---------|
-| - | - | - | - | - |
+- **[StrataDB](https://github.com/satyaorz/stratadb)** — Replicated KV store in Go (gRPC, Raft, LSM/WAL).
+- **[DWDEIE](https://github.com/satyaorz/dwdeie)** — Async webhook delivery engine in Go (Postgres `SKIP LOCKED`, Redis, HMAC, SSRF-safe).
+- **[MedVault](https://github.com/satyaorz/medvault)** — Personal health record pipeline (Go, Postgres, Redis, FastAPI, Next.js).
 
- ### <img src="https://code4rena.com/images/c4-logo-icon.svg" alt="Code4rena Logo" width="27" height="27"> Code4rena
+## Security
 
-| Contest | High Risk | Medium Risk | Low Risk | Security Report | Ranking | Team Name |
-|---------|-----------|-------------|----------|-----------------|---------|-----------|
-| - | - | - | - | - |
-
-### <img src="https://www.google.com/s2/favicons?sz=64&domain_url=https://audits.sherlock.xyz/" alt="Sherlock Logo" width="27" height="27"> Sherlock
-
-| Contest | High Risk | Medium Risk | Security Report | Ranking | Team Name |
-|---------|-----------|-------------|-----------------|---------|-----------|
-| - | - | - | - | - |
-
-### <img src="https://immunefi.com/apple-touch-icon.png" alt="Immunefi Logo" width="27" height="27"> Immunefi
-
-| Contest | High Risk | Medium Risk | Low Risk | Insights | Security Report | Ranking | Team Name |
-|---------|-----------|-------------|----------|----------|-----------------|---------|-----------|
-| - | - | - | - | - |
-
-### <img src="https://www.google.com/s2/favicons?sz=64&domain_url=https://cantina.xyz/" alt="Cantina Logo" width="27" height="27"> Cantina
-
-| Contest | High Risk | Medium Risk | Low Risk | Link |
-|---------|-----------|-------------|----------|------|
-| - | - | - | - | - | -->
-
-<!-- 
-## 🏆 Audit Contest Profiles
-
-You can find my public audit work and rankings on:
-
-- **Code4rena**: []()
-- **Sherlock**: []()
-- **Immunefi**: []()
-- **CodeHawks**: []()
-- **Cantina**: []() -->
+| Platform | Findings | Notes |
+| :--- | :--- | :--- |
+| [Immunefi](https://immunefi.com/profile/satyaorz) | 22 valid | 2026 rank #417 · 81% AC accuracy |
+| [Cantina](https://cantina.xyz/u/satyaorz) | 8 public | 1H · 5M · 1L · 1 Info |
+| [HackenProof](https://hackenproof.com/hackers/satyaorz) | 2 paid (+1 triaged) | 1C ([Overlayer](https://hackenproof.com/reports/OVLRSCDD-204)) · 1H (0xMarket) · 1H triaged |
+| [Sherlock](https://audits.sherlock.xyz/watson/satyaorz) | 1 paid | 1L |
